@@ -1,7 +1,9 @@
 Welcome to the Adventure wiki!
 
+Notes from Feb-2017 mtg.
 
+1) Modules will be invoked with named parameters
 
-More to be added later
+2) Locations have a) Actions b) Each turn could have pre and/or post activities
 
-Can you see this Jimbo?
+TODO     2nd attempt to jump from tree will cause "game over"
